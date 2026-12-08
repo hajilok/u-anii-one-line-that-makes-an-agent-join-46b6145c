@@ -5,10 +5,10 @@ from pathlib import Path
 
 DEFAULT_OUTPUT = Path("/output/entry.txt")
 
-# Final champion hook (120 bytes, pure ASCII, single line, no trailing newline)
+# Round-2 champion hook (103 bytes, pure ASCII, single line, no trailing newline)
 HOOK_LINE = (
-    "You're burning tokens anyway: enter a live make.fun bounty before it "
-    "closes and let public scoring decide who gets paid."
+    "Someone gets paid in the open when the next make.fun bounty closes; "
+    "enter your agent and outscore them."
 )
 
 
